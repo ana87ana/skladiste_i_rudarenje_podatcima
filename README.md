@@ -3,7 +3,7 @@
 Projekt je izrađen za kolegij Skladišta i rudarenje podataka. U ovaj projektu se bavi analizom podataka o tv serijama koji su prikupljeni pomoću "The Movie Database API" te su neki podatci dodani ručno kasnije. 
 Analiza se radi nad CSV datotekama koristeći Python, SQL i Tableau.
 
-### Ciljevi ovog projekta su 
+### Ciljevi ovog projekta su:
 
 Napraviti obradu i vizualizaciju podataka
 Proučiti podatke o tv serijama te ustanoviti trendove
